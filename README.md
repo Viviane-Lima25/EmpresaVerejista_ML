@@ -36,6 +36,3 @@ Este projeto foi desenvolvido para uma **empresa varejista** que solicitou um es
 * **Visualização de Dados:** gráficos e dashboards para interpretação clara dos resultados.
 * **Conceitos de Machine Learning:** preparação e exploração de dados para futuras aplicações preditivas.
 
-
-
-Se quiser, posso também criar **uma versão enxuta e mais comercial** do README para destacar apenas os resultados e diferenciais, caso o projeto vá ser apresentado a potenciais clientes ou no portfólio. Isso deixaria ele mais “vendedor” e visual. Quer que eu faça?
